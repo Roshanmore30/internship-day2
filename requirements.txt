@@ -1,1 +1,1 @@
-psycopg2-binary
+# Day 2 uses only Python stdlib (sqlite3) - no external packages needed

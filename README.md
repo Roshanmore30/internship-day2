@@ -1,10 +1,16 @@
-# Day 2: SQL Schema and Relationships
+# Day 2 - SQLite with Python
 
-## Overview
-PostgreSQL schema (`businesses` and `observations`), seed fixture, and parameterized queries in Python.
+## What I built
+- SQLite schema for students, courses, enrollments
+- Seed data via \seed.sql\
+- Foreign Keys + parameterized queries to prevent SQL injection
 
-## Setup & Run
-1. `pip install -r requirements.txt`
-2. `psql -U postgres -d intern_db -f sql/schema.sql`
-3. `psql -U postgres -d intern_db -f sql/seed.sql`
-4. `python src/run_queries.py`
+## How to run
+\\\powershell
+python src/queries.py
+\\\
+
+## Files
+- \sql/schema.sql\ - tables + constraints
+- \data/fixtures/seed.sql\ - sample data
+- \src/queries.py\ - Python + sqlite3 queries
